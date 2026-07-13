@@ -49,3 +49,25 @@ Successfully ran the official talker/listener demo
 **Hours spent (optional):**6
 
 **Links (optional):*5
+
+
+### Week 2 — 2026-06-22
+
+**Attended this week's meeting:** Yes 
+Understood the concepts of nodes and topics  
+Learned about the publish-subscribe model  
+Successfully launched a MuJoCo robot simulation  
+Able to control robot movement using the keyboard  
+Can use ros2 node list and ros2 topic list to inspect the system  
+Can use rqt_graph to view the computation graph
+**Progress this week**
+- 
+**Challenges & blockers**
+- _..._
+
+**Next steps**
+- _..._
+
+**Hours spent (optional):**6
+
+**Links (optional):*5
