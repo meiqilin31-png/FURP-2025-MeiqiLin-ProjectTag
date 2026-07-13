@@ -89,3 +89,19 @@ URDF robot description file (describing the robot's structure)
 **Hours spent (optional):**6
 
 **Links (optional):*5
+
+
+### Week 4 — 2026-07-06
+
+**Attended this week's meeting:** No 
+Deep dive into TF2, URDF, and sensor integration
+- 
+**Challenges & blockers**
+- _..._
+
+**Next steps**
+- _..._
+
+**Hours spent (optional):**4
+
+**Links (optional):*5
