@@ -30,13 +30,15 @@
 
 <!-- =================  YOUR ENTRIES BELOW  ================= -->
 
-### Week 1 — YYYY-MM-DD
+### Week 1 — 2026-06-15
 
-**Attended this week's meeting:** Yes / No
+**Attended this week's meeting:** Yes 
 
 **Progress this week**
-- Set up repository from the FURP template.
-- _..._
+- Can use basic terminal commands (pwd, ls, cd, mkdir)  
+ROS2 environment verified (Humble version)  
+Can create a workspace and knows to source after running colcon build  
+Successfully ran the official talker/listener demo
 
 **Challenges & blockers**
 - _..._
@@ -44,6 +46,6 @@
 **Next steps**
 - _..._
 
-**Hours spent (optional):**
+**Hours spent (optional):**6
 
-**Links (optional):**
+**Links (optional):*5
