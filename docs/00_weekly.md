@@ -53,7 +53,7 @@ Successfully ran the official talker/listener demo
 
 ### Week 2 — 2026-06-22
 
-**Attended this week's meeting:** Yes 
+**Attended this week's meeting:** No
 Understood the concepts of nodes and topics  
 Learned about the publish-subscribe model  
 Successfully launched a MuJoCo robot simulation  
@@ -61,6 +61,24 @@ Able to control robot movement using the keyboard
 Can use ros2 node list and ros2 topic list to inspect the system  
 Can use rqt_graph to view the computation graph
 **Progress this week**
+- 
+**Challenges & blockers**
+- _..._
+
+**Next steps**
+- _..._
+
+**Hours spent (optional):**6
+
+**Links (optional):*5
+
+
+### Week 3 — 2026-06-29
+
+**Attended this week's meeting:** Yes 
+The role of the TF2 coordinate transformation system  
+Three core coordinate frames: map → odom → base_link  
+URDF robot description file (describing the robot's structure)
 - 
 **Challenges & blockers**
 - _..._
